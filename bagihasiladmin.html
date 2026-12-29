@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bagi Hasil Admin | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="bagihasiladmin.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari warga, blok, atau aktivitas RT...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Ketua RT 05"><span class="topbar-initial" aria-hidden="true">A</span><span class="topbar-user-name">Ketua RT 05</span></summary><div class="account-menu"><a href="profileadmin.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messagesadmin.html">Siarkan Info</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu admin">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi admin">
+          <a href="dashboardadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a href="kalendertanamadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a class="is-current" href="bagihasiladmin.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Admin<small>TUMBUHRT</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <p class="eyebrow">BAGI HASIL</p>
+          <h1>Distribusi Panen</h1>
+          <p>Pantau penawaran warga dan atur distribusi surplus RT 05.</p>
+        </header>
+        <div class="distribution-layout">
+          <div class="distribution-history-column">
+            <section class="panel" aria-labelledby="share-list-title">
+              <div class="panel-heading">
+                <div>
+                  <h2 id="share-list-title">Penawaran Aktif</h2>
+                </div>
+              </div>
+              <ul class="distribution-list">
+                <li class="distribution-item">
+                  <span class="offer-mark" aria-hidden="true">S</span>
+                  <div><h3>Pak Sigit</h3><p>Bayam : 300g · Donasi ke Posyandu</p></div>
+                  <button class="detail-button" type="button" data-offer-detail data-owner="Pak Sigit" data-crop="Bayam" data-amount="300 g" data-destination="Donasi ke Posyandu">Lihat Detail</button>
+                </li>
+                <li class="distribution-item">
+                  <span class="offer-mark" aria-hidden="true">E</span>
+                  <div><h3>Bu Esti</h3><p>Bayam : 200g · Donasi ke Posyandu</p></div>
+                  <button class="detail-button" type="button" data-offer-detail data-owner="Bu Esti" data-crop="Bayam" data-amount="200 g" data-destination="Donasi ke Posyandu">Lihat Detail</button>
+                </li>
+              </ul>
+            </section>
+            <section class="panel" aria-labelledby="share-history-title">
+              <div class="panel-heading">
+                <div>
+                  <h2 id="share-history-title">History Berbagi</h2>
+                </div>
+              </div>
+              <ul class="history-list">
+                <li><span>Pak Sigit → Ibu Yuli</span><small>Selasa, 24 Nov 2026 · Bayam : 200gr</small><span class="status-chip">Selesai</span></li>
+                <li><span>Ibu Yuli → Pak Sigit</span><small>Jumat, 27 Nov 2026 · Bayam : 300gr</small><span class="status-chip">Selesai</span></li>
+              </ul>
+            </section>
+          </div>
+          <section class="panel surplus-panel" aria-labelledby="surplus-title">
+            <div class="panel-heading">
+              <div>
+                <h2 id="surplus-title">Atur Surplus</h2>
+              </div>
+            </div>
+            <ul class="surplus-list">
+              <li><div><h3>Blok A · Bayam</h3><p>1.2 kg · Donasi Posyandu</p></div><div class="row-actions"><button type="button" disabled>Ubah</button><button type="button" disabled>Hapus</button></div></li>
+                <li><div><h3>Blok B · Kangkung</h3><p>800 g · Warga RT 05</p></div><div class="row-actions"><button type="button" disabled>Ubah</button><button type="button" disabled>Hapus</button></div></li>
+            </ul>
+            <form class="surplus-form" id="surplus-form">
+              <div class="field"><label for="surplus-block">Blok &amp; komoditas</label><input id="surplus-block" type="text" value="Blok A · Bayam" required></div>
+              <div class="surplus-fields">
+                <div class="field"><label for="surplus-amount">Jumlah</label><input id="surplus-amount" type="text" value="1.2 kg" required></div>
+                <div class="field"><label for="surplus-destination">Distribusi</label><input id="surplus-destination" type="text" value="Donasi Posyandu" required></div>
+              </div>
+              <button class="action-button" type="submit">Simpan Surplus</button>
+              <p class="form-feedback" id="surplus-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi admin">
+        <a href="dashboardadmin.html" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a href="kalendertanamadmin.html" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a class="is-current" href="bagihasiladmin.html" aria-current="page" aria-label="Bagi Hasil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+      <dialog class="offer-dialog" id="offer-dialog" aria-labelledby="offer-dialog-title">
+        <h2 id="offer-dialog-title">Detail Penawaran</h2>
+        <dl>
+          <div><dt>Warga</dt><dd id="offer-owner"></dd></div>
+          <div><dt>Hasil panen</dt><dd id="offer-crop"></dd></div>
+          <div><dt>Jumlah</dt><dd id="offer-amount"></dd></div>
+          <div><dt>Tujuan</dt><dd id="offer-destination"></dd></div>
+        </dl>
+        <form method="dialog"><button class="offer-dialog-close" type="submit">Tutup</button></form>
+      </dialog>
+    </div>
+    <script>
+      const offerDialog = document.getElementById("offer-dialog");
+      document.querySelector(".distribution-list").addEventListener("click", function (event) {
+        const button = event.target.closest("[data-offer-detail]");
+        if (!button) return;
+        document.getElementById("offer-owner").textContent = button.dataset.owner;
+        document.getElementById("offer-crop").textContent = button.dataset.crop;
+        document.getElementById("offer-amount").textContent = button.dataset.amount;
+        document.getElementById("offer-destination").textContent = button.dataset.destination;
+        offerDialog.showModal();
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && offerDialog.open) {
+          event.preventDefault();
+          offerDialog.close();
+        }
+      });
+
+      document.getElementById("surplus-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        document.getElementById("surplus-feedback").textContent = "Perubahan belum tersimpan.";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Konsol Pesan Admin | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="messagesadmin.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari warga, blok, atau aktivitas RT...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Ketua RT 05"><span class="topbar-initial" aria-hidden="true">A</span><span class="topbar-user-name">Ketua RT 05</span></summary><div class="account-menu"><a href="profileadmin.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messagesadmin.html">Siarkan Info</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu admin">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi admin">
+          <a href="dashboardadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a href="kalendertanamadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a class="is-current" href="messagesadmin.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Admin<small>TUMBUHRT</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <div>
+            <p class="eyebrow">ADMIN</p>
+            <h1>Konsol Pesan &amp; TumbuhBot</h1>
+            <p>Kelola pesan warga dan pengingat kebun.</p>
+          </div>
+        </header>
+        <div class="console-grid">
+          <aside class="panel inbox" aria-labelledby="inbox-title">
+            <h2 id="inbox-title">Pesan masuk</h2>
+            <ul class="inbox-list">
+              <li><button class="inbox-item is-current" type="button" data-inbox-conversation="block-c" aria-pressed="true">
+                <span class="person-mark" aria-hidden="true">W</span>
+                <span><strong>Warga Blok C</strong><small>Permintaan berbagi hasil panen</small></span>
+              </button></li>
+              <li><button class="inbox-item" type="button" data-inbox-conversation="block-a" aria-pressed="false">
+                <span class="person-mark" aria-hidden="true">W</span>
+                <span><strong>Warga Blok A</strong><small>Pertanyaan jadwal siram</small></span>
+              </button></li>
+              <li><button class="inbox-item" type="button" data-inbox-conversation="block-b" aria-pressed="false">
+                <span class="person-mark" aria-hidden="true">W</span>
+                <span><strong>Warga Blok B</strong><small>Informasi kebun warga</small></span>
+              </button></li>
+              <li><button class="inbox-item" type="button" data-inbox-conversation="group" aria-pressed="false">
+                <span class="person-mark" aria-hidden="true">G</span>
+                <span><strong>Grup warga</strong><small>Diskusi kebun warga</small></span>
+              </button></li>
+            </ul>
+          </aside>
+          <section class="panel conversation-panel" aria-labelledby="conversation-title">
+            <header class="conversation-heading">
+              <div>
+                <p class="section-label">Percakapan</p>
+                <h2 id="conversation-title">Warga Blok C</h2>
+              </div>
+              <span class="status" id="request-status">Belum dicatat</span>
+            </header>
+            <div class="chat-history" id="chat-history" aria-live="polite"></div>
+            <div class="conversation-actions" id="conversation-actions">
+              <button class="action-button" id="record-request" type="button" aria-pressed="false">Catat permintaan</button>
+            </div>
+            <form class="reply-form" id="reply-form">
+              <label for="reply-input" id="reply-label">Balas ke Warga Blok C</label>
+              <div class="reply-row">
+                <input id="reply-input" type="text" placeholder="Tulis balasan..." required>
+                <button class="send-button" type="submit">Kirim</button>
+              </div>
+              <p class="feedback" id="reply-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+          <section class="panel reminder-panel" aria-labelledby="reminder-title">
+            <p class="section-label">TUMBUHBOT</p>
+            <h2 id="reminder-title">Log pengingat</h2>
+            <div class="empty-state">
+              <h3>Belum ada pengingat terkirim</h3>
+              <p>Riwayat pengingat otomatis akan tampil di sini.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi admin">
+        <a href="dashboardadmin.html" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a href="kalendertanamadmin.html" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a class="is-current" href="messagesadmin.html" aria-current="page" aria-label="Pesan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+    </div>
+    <script>
+      const activeThreads = {
+        "block-c": [{ className: "incoming-message", text: "Panen bayam sudah siap dibagikan. Apakah bisa dijadwalkan untuk diambil?" }],
+        "block-a": [],
+        "block-b": [],
+        group: []
+      };
+      const chatHistory = document.getElementById("chat-history");
+      const replyInput = document.getElementById("reply-input");
+      const recordRequest = document.getElementById("record-request");
+      const requestStatus = document.getElementById("request-status");
+      let activeConversation = "block-c";
+      let requestRecorded = false;
+
+      function renderConversation() {
+        const messages = activeThreads[activeConversation];
+        const isRequestThread = activeConversation === "block-c";
+        chatHistory.replaceChildren();
+        if (messages.length === 0) {
+          const emptyMessage = document.createElement("p");
+          emptyMessage.className = "empty-conversation";
+          emptyMessage.textContent = "Belum ada pesan di percakapan ini. Tulis pesan untuk memulai.";
+          chatHistory.append(emptyMessage);
+        } else {
+          messages.forEach(function (message) {
+            const item = document.createElement("p");
+            item.className = message.className;
+            item.textContent = message.text;
+            chatHistory.append(item);
+          });
+        }
+
+        document.getElementById("conversation-title").textContent =
+          document.querySelector('[data-inbox-conversation="' + activeConversation + '"] strong').textContent;
+        document.getElementById("conversation-actions").hidden = !isRequestThread;
+        requestStatus.hidden = !isRequestThread;
+        requestStatus.textContent = requestRecorded ? "Ditandai" : "Belum dicatat";
+        recordRequest.textContent = requestRecorded ? "Batalkan penandaan" : "Catat permintaan";
+        recordRequest.setAttribute("aria-pressed", String(requestRecorded));
+        document.getElementById("reply-label").textContent =
+          "Tulis pesan ke " + document.getElementById("conversation-title").textContent;
+      }
+
+      document.querySelector(".inbox-list").addEventListener("click", function (event) {
+        const button = event.target.closest("[data-inbox-conversation]");
+        if (!button) return;
+        activeConversation = button.dataset.inboxConversation;
+        document.querySelectorAll("[data-inbox-conversation]").forEach(function (item) {
+          const isCurrent = item === button;
+          item.classList.toggle("is-current", isCurrent);
+          item.setAttribute("aria-pressed", String(isCurrent));
+        });
+        replyInput.value = "";
+        document.getElementById("reply-feedback").textContent = "";
+        renderConversation();
+      });
+
+      recordRequest.addEventListener("click", function () {
+        requestRecorded = !requestRecorded;
+        renderConversation();
+      });
+
+      document.getElementById("reply-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const text = replyInput.value.trim();
+        if (!text) {
+          document.getElementById("reply-feedback").textContent = "Tulis pesan terlebih dahulu.";
+          return;
+        }
+        activeThreads[activeConversation].push({ className: "outgoing-message", text: text });
+        renderConversation();
+        replyInput.value = "";
+        document.getElementById("reply-feedback").textContent = "Pesan ditampilkan di percakapan.";
+      });
+
+      renderConversation();
+    </script>
+  </body>
+</html>

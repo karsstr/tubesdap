@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pesan dan TumbuhBot | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="messages.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboard.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari tanaman, jadwal, atau panen...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Bu Esti"><span class="topbar-initial" aria-hidden="true">B</span><span class="topbar-user-name">Bu Esti</span></summary><div class="account-menu"><a href="profile.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messages.html">Tanya TumbuhBot</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu utama">
+        <a class="brand" href="dashboard.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi utama">
+          <a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a href="kalendertanam.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a href="bagihasil.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a class="is-current" href="messages.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a href="profile.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Bu Esti<small>TUMBUHRT</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <div>
+            <p class="eyebrow">WARGA BLOK A</p>
+            <h1>Pesan &amp; TumbuhBot</h1>
+            <p>Tanya soal jadwal, panen, dan kebun warga.</p>
+          </div>
+        </header>
+        <div class="message-layout">
+          <aside class="conversation-panel panel" aria-label="Percakapan">
+            <label for="conversation-search">Cari percakapan</label>
+            <input id="conversation-search" type="search" placeholder="Cari pesan">
+            <p class="section-label">Percakapan</p>
+            <ul class="conversation-list" id="conversation-list">
+              <li><button class="conversation is-current" type="button" data-conversation="bot" aria-pressed="true">
+                <span class="bot-mark" aria-hidden="true">T</span>
+                <span><strong>TumbuhBot</strong><small>Jadwal kebun dan panen</small></span>
+              </button></li>
+              <li><button class="conversation" type="button" data-conversation="rt" aria-pressed="false">
+                <span class="person-mark" aria-hidden="true">K</span>
+                <span><strong>Ketua RT</strong><small>Info kebun warga</small></span>
+              </button></li>
+              <li><button class="conversation" type="button" data-conversation="group" aria-pressed="false">
+                <span class="person-mark" aria-hidden="true">W</span>
+                <span><strong>Grup warga</strong><small>Percakapan kebun</small></span>
+              </button></li>
+              <li class="conversation-empty" id="conversation-empty" hidden>Tidak ada percakapan yang cocok.</li>
+            </ul>
+          </aside>
+          <section class="chat-panel panel" aria-labelledby="chat-title">
+            <header class="chat-heading">
+              <span class="bot-mark" id="chat-mark" aria-hidden="true">T</span>
+              <div>
+                <h2 id="chat-title">TumbuhBot</h2>
+                <p id="chat-subtitle">Asisten informasi kebun</p>
+              </div>
+              <span class="block-label" id="chat-context">Blok A</span>
+            </header>
+            <div class="chat-content">
+              <div class="bot-context" id="bot-context">
+                <p class="section-label">Percakapan</p>
+                <div class="bot-message">Halo, Bu Esti. Ada yang ingin ditanyakan tentang jadwal atau kebun?</div>
+                <div class="schedule-card">
+                  <h3>Jadwal hari ini</h3>
+                  <p><span>Siram kebun</span><strong>Selesai</strong></p>
+                  <p><span>Perawatan tanaman</span><strong>Belum dilakukan</strong></p>
+                </div>
+              </div>
+              <p class="conversation-empty-state" id="thread-empty" role="status" hidden>Belum ada pesan di percakapan ini. Tulis pesan untuk memulai.</p>
+              <ul class="sent-messages" id="sent-messages" aria-live="polite"></ul>
+              <p class="form-feedback" id="message-feedback" role="status"></p>
+            </div>
+            <div class="chat-tools" id="chat-tools" aria-label="Pertanyaan">
+              <button type="button" data-prompt="Kapan panen berikutnya?">Kapan panen?</button>
+              <button type="button" data-prompt="Bagaimana cara membagi hasil panen?">Cara bagi hasil</button>
+            </div>
+            <form class="chat-form" id="message-form">
+              <label for="message-input" id="message-label">Tulis pesan ke TumbuhBot</label>
+              <div class="input-row">
+                <input id="message-input" type="text" autocomplete="off" placeholder="Tulis pesan..." required>
+                <button class="send-button" type="submit" aria-label="Kirim pesan">Kirim</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi utama">
+        <a href="dashboard.html" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a href="kalendertanam.html" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a class="is-current" href="messages.html" aria-current="page" aria-label="Pesan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a href="bagihasil.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a href="profile.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+    </div>
+    <script>
+      const messageInput = document.getElementById("message-input");
+      const sentMessages = document.getElementById("sent-messages");
+      const activeMessages = { bot: [], rt: [], group: [] };
+      const threadInfo = {
+        bot: { title: "TumbuhBot", subtitle: "Asisten informasi kebun", mark: "T", context: "Blok A" },
+        rt: { title: "Ketua RT", subtitle: "Info kebun warga", mark: "K", context: "Pesan pribadi" },
+        group: { title: "Grup warga", subtitle: "Diskusi kebun warga", mark: "W", context: "Blok A" }
+      };
+      let activeConversation = "bot";
+
+      function renderConversation() {
+        const info = threadInfo[activeConversation];
+        const messages = activeMessages[activeConversation];
+        document.getElementById("chat-title").textContent = info.title;
+        document.getElementById("chat-subtitle").textContent = info.subtitle;
+        document.getElementById("chat-mark").textContent = info.mark;
+        document.getElementById("chat-context").textContent = info.context;
+        document.getElementById("message-label").textContent = "Tulis pesan ke " + info.title;
+        document.getElementById("bot-context").hidden = activeConversation !== "bot";
+        document.getElementById("chat-tools").hidden = activeConversation !== "bot";
+        document.getElementById("thread-empty").hidden =
+          activeConversation === "bot" || messages.length > 0;
+        sentMessages.replaceChildren();
+        messages.forEach(function (text) {
+          const item = document.createElement("li");
+          item.className = "user-message";
+          item.textContent = text;
+          sentMessages.append(item);
+        });
+      }
+
+      document.getElementById("conversation-list").addEventListener("click", function (event) {
+        const button = event.target.closest("[data-conversation]");
+        if (!button) return;
+        activeConversation = button.dataset.conversation;
+        document.querySelectorAll("[data-conversation]").forEach(function (item) {
+          const isCurrent = item === button;
+          item.classList.toggle("is-current", isCurrent);
+          item.setAttribute("aria-pressed", String(isCurrent));
+        });
+        messageInput.value = "";
+        document.getElementById("message-feedback").textContent = "";
+        renderConversation();
+      });
+
+      document.getElementById("message-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const text = messageInput.value.trim();
+        if (!text) {
+          document.getElementById("message-feedback").textContent = "Tulis pesan terlebih dahulu.";
+          return;
+        }
+        activeMessages[activeConversation].push(text);
+        renderConversation();
+        messageInput.value = "";
+        document.getElementById("message-feedback").textContent = "Pesan ditampilkan di percakapan.";
+      });
+
+      document.getElementById("conversation-search").addEventListener("input", function (event) {
+        const query = event.currentTarget.value.trim().toLocaleLowerCase();
+        const conversations = document.querySelectorAll(".conversation");
+        let visibleCount = 0;
+        conversations.forEach(function (conversation) {
+          const matches = conversation.textContent.toLocaleLowerCase().includes(query);
+          conversation.hidden = !matches;
+          if (matches) visibleCount += 1;
+        });
+        document.getElementById("conversation-empty").hidden = visibleCount > 0;
+      });
+
+      document.querySelector(".chat-tools").addEventListener("click", function (event) {
+        const prompt = event.target.closest("[data-prompt]");
+        if (prompt) {
+          messageInput.value = prompt.dataset.prompt;
+          messageInput.focus();
+        }
+      });
+    </script>
+  </body>
+</html>

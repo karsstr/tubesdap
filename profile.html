@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="profile.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboard.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari tanaman, jadwal, atau panen...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Bu Esti"><span class="topbar-initial" aria-hidden="true">B</span><span class="topbar-user-name">Bu Esti</span></summary><div class="account-menu"><a href="profile.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messages.html">Tanya TumbuhBot</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu utama">
+        <a class="brand" href="dashboard.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi utama">
+          <a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a href="kalendertanam.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a href="bagihasil.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a href="messages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a class="is-current" href="profile.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Bu Esti<small>TUMBUHRT</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <p class="eyebrow">PROFILE</p>
+          <h1>Edit Profil</h1>
+          <p>Ubah data profil akunmu dan pantau riwayat aktivitas kebun.</p>
+        </header>
+        <div class="profile-layout">
+          <section class="profile-form-panel" aria-labelledby="profile-section-title">
+            <h2 class="sr-only" id="profile-section-title">Data profil warga</h2>
+            <div class="profile-photo-row">
+              <img class="profile-photo" id="profile-photo-preview" src="asset/Dummy%20Foto%20Profile.png" alt="Foto profil Bu Esti" width="60" height="60">
+              <div class="profile-photo-controls">
+                <label class="photo-change-button" for="profile-photo-input">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+                  <span>Ubah Foto</span>
+                  <input class="photo-file-input" id="profile-photo-input" type="file" accept="image/png,image/jpeg" aria-describedby="profile-photo-help profile-photo-feedback">
+                </label>
+                <small id="profile-photo-help">JPG atau PNG maks. 2 MB</small>
+                <p class="photo-feedback" id="profile-photo-feedback" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+            <form class="profile-form" id="profile-form">
+              <div class="field"><label for="profile-name">Nama Lengkap</label><input id="profile-name" type="text" value="Bu Esti" required></div>
+              <div class="field"><label for="profile-email">Email</label><input id="profile-email" type="email" value="esti.warga@tumbuhrt.id" required></div>
+              <div class="field"><label for="profile-location">Lokasi Kebun RT</label><input id="profile-location" type="text" value="Blok A · Kebun Warga RT 05" required></div>
+              <button class="save-button" type="submit">Simpan Perubahan</button>
+              <p class="form-feedback" id="profile-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+          <aside class="activity-panel" aria-labelledby="activity-title">
+            <div class="activity-heading"><h2 id="activity-title">Riwayat Aktivitas</h2></div>
+            <section class="activity-group" aria-labelledby="share-history-title">
+              <h3 id="share-history-title">History Bagi Hasil</h3>
+              <article class="activity-item"><div><strong>Bayam untuk Ibu Yuli</strong><small>300 gram · 21 Okt 2026</small></div><span class="status-chip">Selesai</span></article>
+            </section>
+            <section class="activity-group" aria-labelledby="harvest-history-title">
+              <h3 id="harvest-history-title">History Panen</h3>
+              <article class="activity-item"><div><strong>300 gram Bayam</strong><small>Rabu, 21 Oktober 2026</small></div><span>Blok A</span></article>
+              <article class="activity-item"><div><strong>300 gram Kangkung</strong><small>Jumat, 02 Oktober 2026</small></div><span>Blok A</span></article>
+            </section>
+          </aside>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi utama">
+        <a href="dashboard.html" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a href="kalendertanam.html" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a href="messages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a href="bagihasil.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a class="is-current" href="profile.html" aria-current="page" aria-label="Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+    </div>
+    <script>
+      const photoInput = document.getElementById("profile-photo-input");
+      const photoPreview = document.getElementById("profile-photo-preview");
+      const photoFeedback = document.getElementById("profile-photo-feedback");
+      let photoPreviewUrl = "";
+
+      photoInput.addEventListener("change", function () {
+        const file = photoInput.files[0];
+        if (!file) return;
+        if (!["image/png", "image/jpeg"].includes(file.type)) {
+          photoFeedback.textContent = "Pilih file gambar JPG atau PNG.";
+          photoInput.value = "";
+          return;
+        }
+        if (file.size > 2 * 1024 * 1024) {
+          photoFeedback.textContent = "Ukuran foto maksimal 2 MB.";
+          photoInput.value = "";
+          return;
+        }
+        if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+        photoPreviewUrl = URL.createObjectURL(file);
+        photoPreview.src = photoPreviewUrl;
+        photoPreview.alt = "Pratinjau foto profil";
+        photoFeedback.textContent = "Pratinjau diperbarui. Perubahan belum tersimpan.";
+      });
+
+      document.getElementById("profile-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        document.getElementById("profile-feedback").textContent = "Perubahan belum tersimpan.";
+      });
+    </script>
+  </body>
+</html>

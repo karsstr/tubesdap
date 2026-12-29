@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kalender Tanam | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="kalendertanam.css">
+  </head>
+  <body class="calendar-page">
+    <div class="calendar-app min-h-screen">
+      <header class="calendar-header">
+        <a class="calendar-brand" href="dashboard.html">
+          <img src="asset/tumbuhrt-logo%202.png" alt="" width="77" height="75">
+          <span>TUMBUHRT</span>
+        </a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari tanaman, jadwal, atau panen...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Bu Esti"><span class="topbar-initial" aria-hidden="true">B</span><span class="topbar-user-name">Bu Esti</span></summary><div class="account-menu"><a href="profile.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messages.html">Tanya TumbuhBot</a></div>
+      </header>
+
+      <aside class="calendar-sidebar" aria-label="Menu utama">
+        <a class="calendar-brand calendar-sidebar-brand" href="dashboard.html">
+          <img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40">
+          <span>TUMBUHRT</span>
+        </a>
+        <nav class="calendar-side-nav" aria-label="Navigasi utama">
+          <a class="calendar-nav-item" href="dashboard.html" aria-label="Beranda">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg>
+            <span>Beranda</span>
+          </a>
+          <a class="calendar-nav-item is-current" href="#calendar-grid" aria-current="page" aria-label="Kalender Tanam">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+            <span>Kalender Tanam</span>
+          </a>
+          <a class="calendar-nav-item" href="bagihasil.html" aria-label="Bagi Hasil">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>Bagi Hasil</span>
+          </a>
+          <a class="calendar-nav-item" href="messages.html" aria-label="Pesan">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg>
+            <span>Pesan</span>
+          </a>
+          <a class="calendar-nav-item" href="profile.html" aria-label="Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>
+            <span>Profile</span>
+          </a>
+        </nav>
+        <footer class="calendar-footer">
+          <span>Bu Esti</span>
+          <small>TUMBUHRT</small>
+        </footer>
+      </aside>
+
+      <main class="calendar-main">
+        <header class="calendar-page-heading">
+          <div>
+            <p class="calendar-eyebrow">KALENDER</p>
+            <h1 id="calendar-title">Blok A <span aria-hidden="true">|</span> Bayam</h1>
+            <p class="calendar-cycle-line">Siklus tanam: Tanam Minggu 1, Panen Minggu 5</p>
+          </div>
+          <img class="heading-plant" src="asset/Dummy%20Foto%20Profile.png" alt="" width="90" height="84">
+        </header>
+
+        <div class="calendar-layout">
+          <section class="calendar-card" id="calendar-grid" aria-labelledby="month-title">
+            <div class="calendar-month">
+              <h2 id="month-title">Desember 2026</h2>
+            </div>
+
+            <div class="calendar-weekdays" aria-hidden="true">
+              <span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span>
+            </div>
+
+            <div class="calendar-days" aria-label="Tanggal bulan Desember 2026">
+              <span class="calendar-day is-adjacent">30</span>
+              <span class="calendar-day">1</span>
+              <span class="calendar-day">2</span>
+              <button class="calendar-day is-event is-selected is-clickable" type="button" data-open-schedule data-date="Kamis, 3 Desember 2026" data-context="Blok A | Bayam · Minggu ke-4" data-has-details="true" aria-label="Lihat jadwal tanggal 3 Desember 2026">3</button>
+              <span class="calendar-day">4</span>
+              <span class="calendar-day">5</span>
+              <span class="calendar-day">6</span>
+
+              <span class="calendar-day">7</span>
+              <button class="calendar-day is-event is-clickable" type="button" data-open-schedule data-date="Selasa, 8 Desember 2026" data-context="Blok A | Bayam" aria-label="Lihat jadwal tanggal 8 Desember 2026">8</button>
+              <span class="calendar-day">9</span>
+              <span class="calendar-day">10</span>
+              <span class="calendar-day">11</span>
+              <button class="calendar-day is-event is-clickable" type="button" data-open-schedule data-date="Sabtu, 12 Desember 2026" data-context="Blok A | Bayam" aria-label="Lihat jadwal tanggal 12 Desember 2026">12</button>
+              <span class="calendar-day">13</span>
+
+              <span class="calendar-day">14</span>
+              <span class="calendar-day">15</span>
+              <span class="calendar-day">16</span>
+              <button class="calendar-day is-event is-clickable" type="button" data-open-schedule data-date="Kamis, 17 Desember 2026" data-context="Blok A | Bayam" aria-label="Lihat jadwal tanggal 17 Desember 2026">17</button>
+              <span class="calendar-day">18</span>
+              <span class="calendar-day">19</span>
+              <span class="calendar-day">20</span>
+
+              <span class="calendar-day">21</span>
+              <button class="calendar-day is-event is-clickable" type="button" data-open-schedule data-date="Selasa, 22 Desember 2026" data-context="Blok A | Bayam" aria-label="Lihat jadwal tanggal 22 Desember 2026">22</button>
+              <span class="calendar-day">23</span>
+              <span class="calendar-day">24</span>
+              <span class="calendar-day">25</span>
+              <span class="calendar-day">26</span>
+              <span class="calendar-day">27</span>
+
+              <span class="calendar-day">28</span>
+              <button class="calendar-day is-event is-clickable" type="button" data-open-schedule data-date="Selasa, 29 Desember 2026" data-context="Blok A | Bayam" aria-label="Lihat jadwal tanggal 29 Desember 2026">29</button>
+              <span class="calendar-day">30</span>
+              <span class="calendar-day">31</span>
+              <span class="calendar-day is-adjacent">1</span>
+              <span class="calendar-day is-adjacent">2</span>
+              <span class="calendar-day is-adjacent">3</span>
+            </div>
+
+            <div class="calendar-legend" aria-label="Keterangan kalender">
+              <span><i class="legend-dot is-scheduled" aria-hidden="true"></i>Jadwal perawatan</span>
+            </div>
+
+            <div class="calendar-mobile-action">
+              <hr>
+              <button class="schedule-button" type="button" data-open-schedule data-date="Kamis, 3 Desember 2026" data-context="Blok A | Bayam · Minggu ke-4" data-has-details="true">Lihat Detail Jadwal</button>
+            </div>
+          </section>
+
+          <aside class="calendar-cycle-panel" aria-label="Siklus tanaman">
+            <section class="cycle-card">
+              <h2>Siklus Tanaman</h2>
+              <p class="cycle-block">Blok A | Bayam</p>
+              <p class="cycle-step">Tanam Minggu 1</p>
+              <p class="cycle-step">Panen Minggu 5</p>
+            </section>
+            <section class="desktop-action-card" aria-label="Detail jadwal">
+              <button class="schedule-button" type="button" data-open-schedule data-date="Kamis, 3 Desember 2026" data-context="Blok A | Bayam · Minggu ke-4" data-has-details="true">Lihat Detail Jadwal</button>
+            </section>
+          </aside>
+        </div>
+      </main>
+
+      <nav class="calendar-mobile-nav" aria-label="Navigasi utama">
+        <a class="mobile-nav-item" href="dashboard.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg>
+          <span>Beranda</span>
+        </a>
+        <a class="mobile-nav-item is-current" href="#calendar-grid" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+          <span>Kalender</span>
+        </a>
+        <a class="mobile-nav-item" href="messages.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg>
+          <span>Pesan</span>
+        </a>
+        <a class="mobile-nav-item" href="bagihasil.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Bagi Hasil</span>
+        </a>
+        <a class="mobile-nav-item" href="profile.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>
+          <span>Profile</span>
+        </a>
+      </nav>
+
+      <dialog class="schedule-dialog" id="schedule-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-heading">
+          <h2 id="dialog-title">Detail Jadwal</h2>
+          <form method="dialog">
+            <button class="dialog-icon-close" type="submit" aria-label="Tutup detail jadwal">×</button>
+          </form>
+        </div>
+
+        <div class="dialog-date">
+          <p id="dialog-date">Kamis, 3 Desember 2026</p>
+          <span id="dialog-context">Blok A | Bayam · Minggu ke-4</span>
+        </div>
+
+        <div class="schedule-list">
+          <article class="schedule-item">
+            <div class="schedule-item-heading">
+              <h3>Siram Bayam</h3>
+              <span class="schedule-status is-done">Selesai</span>
+            </div>
+            <p class="schedule-time">07.00 – 07.30 WIB</p>
+            <p class="schedule-description">Siram secukupnya hingga tanah lembap.</p>
+          </article>
+          <article class="schedule-item">
+            <div class="schedule-item-heading">
+              <h3>Pupuk Minggu ke-4</h3>
+              <span class="schedule-status is-pending">Belum selesai</span>
+            </div>
+            <p class="schedule-time">17.00 – 17.30 WIB</p>
+            <p class="schedule-description">Berikan pupuk sesuai takaran tanaman.</p>
+          </article>
+        </div>
+        <p class="schedule-empty" id="schedule-empty" role="status" hidden>Detail jadwal untuk tanggal ini belum tersedia.</p>
+
+        <form class="dialog-footer" method="dialog">
+          <button class="dialog-close-button" type="submit">Tutup</button>
+        </form>
+      </dialog>
+    </div>
+
+    <script>
+      const scheduleDialog = document.getElementById("schedule-dialog");
+      const scheduleList = document.querySelector(".schedule-list");
+      const scheduleEmpty = document.getElementById("schedule-empty");
+      const scheduleDate = document.getElementById("dialog-date");
+      const scheduleContext = document.getElementById("dialog-context");
+
+      function handleScheduleClick(event) {
+        if (event.type === "keydown") {
+          if (event.key === "Escape" && scheduleDialog.open) {
+            event.preventDefault();
+            scheduleDialog.close();
+          }
+          return;
+        }
+
+        const trigger = event.target.closest("[data-open-schedule]");
+        if (trigger) {
+          scheduleDate.textContent = trigger.dataset.date;
+          scheduleContext.textContent = trigger.dataset.context;
+          const hasDetails = trigger.dataset.hasDetails === "true";
+          scheduleList.hidden = !hasDetails;
+          scheduleEmpty.hidden = hasDetails;
+          scheduleDialog.showModal();
+          if (trigger.classList.contains("calendar-day")) {
+            document.querySelectorAll(".calendar-day.is-selected").forEach(function (day) {
+              day.classList.remove("is-selected");
+            });
+            trigger.classList.add("is-selected");
+          }
+        } else if (event.target === scheduleDialog) {
+          scheduleDialog.close();
+        }
+      }
+
+      document.addEventListener("click", handleScheduleClick);
+      document.addEventListener("keydown", handleScheduleClick);
+    </script>
+  </body>
+</html>

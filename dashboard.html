@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beranda | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+  </head>
+  <body class="dashboard-page">
+    <div class="dashboard-app">
+      <header class="dashboard-mobile-header">
+        <a class="dashboard-brand" href="#dashboard">
+          <img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40">
+          <span>TUMBUHRT</span>
+        </a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari tanaman, jadwal, atau panen...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Bu Esti"><span class="topbar-initial" aria-hidden="true">B</span><span class="topbar-user-name">Bu Esti</span></summary><div class="account-menu"><a href="profile.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messages.html">Tanya TumbuhBot</a></div>
+      </header>
+
+      <aside class="dashboard-sidebar" aria-label="Menu utama">
+        <a class="dashboard-brand dashboard-sidebar-brand" href="#dashboard">
+          <img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40">
+          <span>TUMBUHRT</span>
+        </a>
+        <nav class="dashboard-side-nav" aria-label="Navigasi utama">
+          <a class="dashboard-nav-item is-current" href="#dashboard" aria-current="page" aria-label="Beranda">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg>
+            <span>Beranda</span>
+          </a>
+          <a class="dashboard-nav-item" href="kalendertanam.html" aria-label="Kalender Tanam">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+            <span>Kalender Tanam</span>
+          </a>
+          <a class="dashboard-nav-item" href="bagihasil.html" aria-label="Bagi Hasil">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>Bagi Hasil</span>
+          </a>
+          <a class="dashboard-nav-item" href="messages.html" aria-label="Pesan">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg>
+            <span>Pesan</span>
+          </a>
+          <a class="dashboard-nav-item" href="profile.html" aria-label="Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>
+            <span>Profile</span>
+          </a>
+        </nav>
+        <footer class="dashboard-sidebar-footer">
+          <span>Bu Esti</span>
+          <small>TUMBUHRT</small>
+        </footer>
+      </aside>
+
+      <main class="dashboard-main" id="dashboard">
+        <header class="dashboard-heading">
+          <div class="dashboard-heading-copy">
+            <p class="dashboard-eyebrow">BERANDA</p>
+            <h1>Selamat Datang, <span>Bu Esti</span></h1>
+            <p class="dashboard-heading-subtitle">Ringkasan kebun dan hasil panen</p>
+          </div>
+        </header>
+
+        <div class="dashboard-content">
+          <section class="dashboard-plant-card" aria-labelledby="plant-title">
+            <p class="dashboard-section-label">Tanamanku</p>
+            <div class="dashboard-plant-name-row">
+              <h2 id="plant-title">Blok A <span aria-hidden="true">|</span> Bayam</h2>
+              <span class="dashboard-week">Minggu ke - 4</span>
+            </div>
+            <div class="dashboard-progress-copy">
+              <span>Segera Disiram <span aria-hidden="true">|</span> Pukul 07.00</span>
+              <span class="dashboard-growth">70% Pertumbuhan</span>
+            </div>
+            <progress class="dashboard-progress" value="70" max="100" aria-label="Pertumbuhan tanaman">70%</progress>
+          </section>
+
+          <div class="dashboard-panels">
+            <section class="dashboard-panel" aria-labelledby="today-title">
+              <h2 id="today-title">Jadwal Hari Ini</h2>
+              <ul class="dashboard-record-list">
+                <li class="dashboard-record">
+                  <div>
+                    <h3>Siram Bayam</h3>
+                    <p>07.00, Sudah Dilakukan</p>
+                  </div>
+                  <span class="dashboard-status is-done">Selesai</span>
+                </li>
+                <li class="dashboard-record">
+                  <div>
+                    <h3>Pupuk Minggu ke - 4</h3>
+                    <p>17.00, Belum Dilakukan</p>
+                  </div>
+                  <span class="dashboard-status is-pending">Belum Selesai</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="dashboard-panel" aria-labelledby="harvest-title">
+              <h2 id="harvest-title">Panen Terakhir</h2>
+              <ul class="dashboard-record-list">
+                <li class="dashboard-record">
+                  <div>
+                    <h3>300 gram Bayam</h3>
+                    <p>Rabu, 21 Oktober 2026</p>
+                  </div>
+                  <a class="dashboard-share-button" href="bagihasil.html">Bagikan</a>
+                </li>
+                <li class="dashboard-record">
+                  <div>
+                    <h3>300 gram Kangkung</h3>
+                    <p>Jumat, 02 Oktober 2026</p>
+                  </div>
+                  <a class="dashboard-share-button" href="bagihasil.html">Bagikan</a>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </main>
+
+      <nav class="dashboard-mobile-nav" aria-label="Navigasi utama">
+        <a class="dashboard-mobile-nav-item is-current" href="#dashboard" aria-current="page" aria-label="Beranda">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg>
+          <span>Beranda</span>
+        </a>
+        <a class="dashboard-mobile-nav-item" href="kalendertanam.html" aria-label="Kalender Tanam">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+          <span>Kalender</span>
+        </a>
+        <a class="dashboard-mobile-nav-item" href="messages.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg>
+          <span>Pesan</span>
+        </a>
+        <a class="dashboard-mobile-nav-item" href="bagihasil.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Bagi Hasil</span>
+        </a>
+        <a class="dashboard-mobile-nav-item" href="profile.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>
+          <span>Profile</span>
+        </a>
+      </nav>
+    </div>
+  </body>
+</html>

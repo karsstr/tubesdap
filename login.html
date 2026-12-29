@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Masuk Akun | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="login.css">
+  </head>
+  <body class="min-h-screen">
+    <div class="login-page relative min-h-screen">
+      <header class="site-header z-10">
+        <nav aria-label="Navigasi akun">
+          <a class="brand-link inline-flex items-center" href="#login-form">
+            <img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40">
+            <span>TUMBUHRT</span>
+          </a>
+        </nav>
+      </header>
+
+      <main class="login-layout grid">
+        <section class="brand-panel" aria-label="Tentang Tumbuhrt">
+          <div class="plant-mark" aria-hidden="true">
+            <img src="asset/Dummy%20Foto%20Profile.png" alt="" width="90" height="84">
+          </div>
+          <p class="tagline">Tumbuh bersama,<br>berbagi hasil.</p>
+        </section>
+
+        <section class="login-panel" aria-labelledby="login-title">
+          <div class="login-card">
+            <div class="mobile-plant-mark" aria-hidden="true">
+              <img src="asset/Dummy%20Foto%20Profile.png" alt="" width="90" height="84">
+            </div>
+            <h1 id="login-title">Masuk Akun</h1>
+
+            <form id="login-form" class="w-full">
+              <div class="form-field">
+                <label for="account">Email atau nomor HP</label>
+                <input id="account" type="text" autocomplete="username" placeholder="Masukkan Email atau nomor HP" required>
+              </div>
+
+              <div class="form-field">
+                <label for="password">Kata Sandi</label>
+                <input id="password" type="password" autocomplete="current-password" placeholder="Masukkan Kata Sandi" required>
+              </div>
+
+              <div class="action-row">
+                <button class="primary-action" type="submit">Masuk</button>
+                <details class="secondary-action">
+                  <summary>Daftar Akun</summary>
+                  <p class="disclosure-copy">Pendaftaran belum tersedia.</p>
+                </details>
+              </div>
+            </form>
+
+            <details class="forgot-action">
+              <summary>Lupa Kata Sandi?</summary>
+              <p class="disclosure-copy">Pemulihan kata sandi belum tersedia.</p>
+            </details>
+            <p class="status-note" id="login-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer flex items-center">
+        <img src="asset/tumbuhrt-logo%202.png" alt="" width="64" height="64">
+        <span class="footer-brand">TUMBUHRT</span>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("login-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const email = document.getElementById("account").value.trim().toLowerCase();
+        const password = document.getElementById("password").value;
+        const feedback = document.getElementById("login-feedback");
+
+        if (email === "warga@gmail.com" && password === "warga123") {
+          window.location.href = "dashboard.html";
+        } else if (email === "adminrt@gmail.com" && password === "adminrt123") {
+          window.location.href = "dashboardadmin.html";
+        } else {
+          feedback.textContent = "Email atau kata sandi tidak sesuai.";
+        }
+      });
+    </script>
+  </body>
+</html>

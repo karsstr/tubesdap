@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile Admin | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="profileadmin.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari warga, blok, atau aktivitas RT...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Ketua RT 05"><span class="topbar-initial" aria-hidden="true">A</span><span class="topbar-user-name">Ketua RT 05</span></summary><div class="account-menu"><a href="profileadmin.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messagesadmin.html">Siarkan Info</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu admin">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi admin">
+          <a href="dashboardadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a href="kalendertanamadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a class="is-current" href="profileadmin.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Ketua RT 05<small>TUMBUHRT · RT 05</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <p class="eyebrow">PROFILE ADMIN</p>
+          <h1>Edit Profil Admin</h1>
+          <p>Kelola data pengurus dan pantau riwayat distribusi RT 05.</p>
+        </header>
+        <div class="profile-layout">
+          <section class="profile-form-panel" aria-labelledby="admin-profile-section-title">
+            <h2 class="sr-only" id="admin-profile-section-title">Data profil pengurus</h2>
+            <div class="profile-photo-row">
+              <img class="profile-photo" id="admin-profile-photo-preview" src="asset/Dummy%20Foto%20Profile.png" alt="Foto profil pengurus RT" width="60" height="60">
+              <div class="profile-photo-controls">
+                <label class="photo-change-button" for="admin-profile-photo-input">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+                  <span>Ubah Foto</span>
+                  <input class="photo-file-input" id="admin-profile-photo-input" type="file" accept="image/png,image/jpeg" aria-describedby="admin-photo-help admin-photo-feedback">
+                </label>
+                <small id="admin-photo-help">JPG atau PNG maks. 2 MB</small>
+                <p class="photo-feedback" id="admin-photo-feedback" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+            <form class="profile-form" id="admin-profile-form">
+              <div class="field"><label for="admin-name">Nama Lengkap</label><input id="admin-name" type="text" value="Ketua RT 05" required></div>
+              <div class="field"><label for="admin-block">Blok Rumah</label><input id="admin-block" type="text" value="Sekretariat RT 05 · Blok A" required></div>
+              <div class="field"><label for="admin-email">Email</label><input id="admin-email" type="email" value="admin05@tumbuhrt.id" required></div>
+              <button class="save-button" type="submit">Simpan Perubahan</button>
+              <p class="form-feedback" id="admin-profile-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+          <aside class="activity-panel" aria-labelledby="admin-activity-title">
+            <div class="activity-heading"><h2 id="admin-activity-title">Riwayat Aktivitas</h2></div>
+            <section class="activity-group" aria-labelledby="admin-sharing-title">
+              <h3 id="admin-sharing-title">History Bagi Hasil</h3>
+              <article class="activity-item"><div><strong>Donasi Posyandu</strong><small>1.2 kg · Kamis, 3 Des 2026 | Blok A</small></div><span class="status-chip">Tersalur</span></article>
+              <article class="activity-item"><div><strong>Surplus Warga Blok B</strong><small>800 gram · Min, 29 Nov 2026</small></div><span class="status-chip">Tersalur</span></article>
+            </section>
+            <section class="activity-group" aria-labelledby="admin-harvest-title">
+              <h3 id="admin-harvest-title">History Panen RT</h3>
+              <article class="activity-item"><div><strong>4.5 kg Kangkung RT 05</strong><small>Rabu, 21 Okt 2026</small></div><span>Semua Blok</span></article>
+            </section>
+          </aside>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi admin">
+        <a href="dashboardadmin.html" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a href="kalendertanamadmin.html" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a class="is-current" href="profileadmin.html" aria-current="page" aria-label="Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+    </div>
+    <script>
+      const photoInput = document.getElementById("admin-profile-photo-input");
+      const photoPreview = document.getElementById("admin-profile-photo-preview");
+      const photoFeedback = document.getElementById("admin-photo-feedback");
+      let photoPreviewUrl = "";
+
+      photoInput.addEventListener("change", function () {
+        const file = photoInput.files[0];
+        if (!file) return;
+        if (!["image/png", "image/jpeg"].includes(file.type)) {
+          photoFeedback.textContent = "Pilih file gambar JPG atau PNG.";
+          photoInput.value = "";
+          return;
+        }
+        if (file.size > 2 * 1024 * 1024) {
+          photoFeedback.textContent = "Ukuran foto maksimal 2 MB.";
+          photoInput.value = "";
+          return;
+        }
+        if (photoPreviewUrl) URL.revokeObjectURL(photoPreviewUrl);
+        photoPreviewUrl = URL.createObjectURL(file);
+        photoPreview.src = photoPreviewUrl;
+        photoPreview.alt = "Pratinjau foto profil";
+        photoFeedback.textContent = "Pratinjau diperbarui. Perubahan belum tersimpan.";
+      });
+
+      document.getElementById("admin-profile-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        document.getElementById("admin-profile-feedback").textContent = "Perubahan belum tersimpan.";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Beranda Admin | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="dashboardadmin.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari warga, blok, atau aktivitas RT...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Ketua RT 05"><span class="topbar-initial" aria-hidden="true">A</span><span class="topbar-user-name">Ketua RT 05</span></summary><div class="account-menu"><a href="profileadmin.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messagesadmin.html">Siarkan Info</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu admin">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi admin">
+          <a class="is-current" href="dashboardadmin.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a href="kalendertanamadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Admin<small>TUMBUHRT</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <p class="eyebrow">BERANDA ADMIN</p>
+          <h1>Selamat Datang, Admin</h1>
+          <p>Ringkasan kebun warga</p>
+        </header>
+        <section class="summary" aria-label="Ringkasan kebun">
+          <div class="summary-grid">
+            <article class="summary-card">
+              <h2>Partisipasi Bulan Ini</h2>
+              <p>70%</p>
+              <span>+5 dari bulan lalu</span>
+            </article>
+            <article class="summary-card">
+              <h2>Total Panen Tercatat</h2>
+              <p>1.4 kg</p>
+              <span>4 rumah aktif</span>
+            </article>
+          </div>
+        </section>
+        <div class="panel-grid">
+          <section class="panel" aria-labelledby="schedule-title">
+            <h2 id="schedule-title">Status Rumah per Blok</h2>
+            <div class="table-wrap">
+              <table class="block-table">
+                <thead><tr><th scope="col">Blok</th><th scope="col">Rumah</th><th scope="col">Status</th><th scope="col">Tanaman</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Blok A</th><td>4 rumah</td><td><span class="status-chip">1 aktif</span></td><td>Bayam</td></tr>
+                  <tr><th scope="row">Blok B</th><td>5 rumah</td><td><span class="status-chip">3 aktif</span></td><td>Kangkung</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <div class="admin-dashboard-side">
+            <section class="panel" aria-labelledby="surplus-title">
+              <h2 id="surplus-title">Surplus Minggu Ini</h2>
+              <h3>Blok A | Bayam</h3>
+              <p>1.2 kg | 4 rumah berpotensi surplus</p>
+              <a class="text-link action-link" href="bagihasiladmin.html">Atur Distribusi</a>
+            </section>
+            <section class="panel action-panel" aria-labelledby="actions-title">
+              <h2 id="actions-title">Atur Tindakan</h2>
+              <a class="text-link" href="kalendertanamadmin.html">Atur Kalender</a>
+              <button class="text-link export-action" type="button" disabled>Export Data</button>
+              <p>Ekspor belum tersedia.</p>
+            </section>
+          </div>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi admin">
+        <a class="is-current" href="dashboardadmin.html" aria-current="page" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a href="kalendertanamadmin.html" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+    </div>
+  </body>
+</html>

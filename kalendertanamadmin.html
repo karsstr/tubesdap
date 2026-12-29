@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kalender Tanam Admin | Tumbuhrt</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="kalendertanamadmin.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="mobile-header">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <div class="topbar-search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Cari warga, blok, atau aktivitas RT...</span></div>
+        <div class="topbar-actions"><details class="topbar-account"><summary class="topbar-user" aria-label="Menu akun Ketua RT 05"><span class="topbar-initial" aria-hidden="true">A</span><span class="topbar-user-name">Ketua RT 05</span></summary><div class="account-menu"><a href="profileadmin.html">Profile</a><a href="login.html">Keluar</a></div></details><a class="topbar-action" href="messagesadmin.html">Siarkan Info</a></div>
+      </header>
+      <aside class="sidebar" aria-label="Menu admin">
+        <a class="brand" href="dashboardadmin.html"><img src="asset/tumbuhrt-logo%202.png" alt="" width="40" height="40"><span>TUMBUHRT</span></a>
+        <nav class="side-nav" aria-label="Navigasi admin">
+          <a href="dashboardadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+          <a class="is-current" href="kalendertanamadmin.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender Tanam</span></a>
+          <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+          <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+          <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+        </nav>
+        <footer class="sidebar-footer">Admin<small>TUMBUHRT</small></footer>
+      </aside>
+      <main class="main">
+        <header class="page-heading">
+          <p class="eyebrow">KALENDER ADMIN</p>
+          <h1>Kalender Tanam</h1>
+          <p>Atur jadwal perawatan untuk kebun warga.</p>
+        </header>
+        <div class="calendar-filters">
+          <div class="field"><label for="admin-block">Blok</label><select id="admin-block" disabled><option>Blok A</option></select></div>
+          <div class="field"><label for="admin-crop">Tanaman</label><select id="admin-crop" disabled><option>Bayam</option></select></div>
+        </div>
+        <div class="calendar-layout">
+          <section class="panel calendar-panel" aria-labelledby="month-title">
+            <div class="calendar-title-row">
+              <div>
+                <h2 id="month-title">Desember 2026</h2>
+              </div>
+            </div>
+            <div class="weekdays" aria-hidden="true">
+              <span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span>
+            </div>
+            <div class="days" aria-label="Tanggal bulan Desember 2026">
+              <span class="adjacent">30</span><button type="button" data-day="Selasa, 1 Desember" aria-pressed="false">1</button><button type="button" data-day="Rabu, 2 Desember" aria-pressed="false">2</button><button class="scheduled is-selected" type="button" data-day="Kamis, 3 Desember" data-has-schedule="true" aria-pressed="true">3</button><button type="button" data-day="Jumat, 4 Desember" aria-pressed="false">4</button><button type="button" data-day="Sabtu, 5 Desember" aria-pressed="false">5</button><button type="button" data-day="Minggu, 6 Desember" aria-pressed="false">6</button>
+              <button type="button" data-day="Senin, 7 Desember" aria-pressed="false">7</button><button class="scheduled" type="button" data-day="Selasa, 8 Desember" aria-pressed="false">8</button><button type="button" data-day="Rabu, 9 Desember" aria-pressed="false">9</button><button type="button" data-day="Kamis, 10 Desember" aria-pressed="false">10</button><button type="button" data-day="Jumat, 11 Desember" aria-pressed="false">11</button><button class="scheduled" type="button" data-day="Sabtu, 12 Desember" aria-pressed="false">12</button><button type="button" data-day="Minggu, 13 Desember" aria-pressed="false">13</button>
+              <button type="button" data-day="Senin, 14 Desember" aria-pressed="false">14</button><button type="button" data-day="Selasa, 15 Desember" aria-pressed="false">15</button><button type="button" data-day="Rabu, 16 Desember" aria-pressed="false">16</button><button class="scheduled" type="button" data-day="Kamis, 17 Desember" aria-pressed="false">17</button><button type="button" data-day="Jumat, 18 Desember" aria-pressed="false">18</button><button type="button" data-day="Sabtu, 19 Desember" aria-pressed="false">19</button><button type="button" data-day="Minggu, 20 Desember" aria-pressed="false">20</button>
+              <button type="button" data-day="Senin, 21 Desember" aria-pressed="false">21</button><button class="scheduled" type="button" data-day="Selasa, 22 Desember" aria-pressed="false">22</button><button type="button" data-day="Rabu, 23 Desember" aria-pressed="false">23</button><button type="button" data-day="Kamis, 24 Desember" aria-pressed="false">24</button><button type="button" data-day="Jumat, 25 Desember" aria-pressed="false">25</button><button type="button" data-day="Sabtu, 26 Desember" aria-pressed="false">26</button><button type="button" data-day="Minggu, 27 Desember" aria-pressed="false">27</button>
+              <button type="button" data-day="Senin, 28 Desember" aria-pressed="false">28</button><button class="scheduled" type="button" data-day="Selasa, 29 Desember" aria-pressed="false">29</button><button type="button" data-day="Rabu, 30 Desember" aria-pressed="false">30</button><button type="button" data-day="Kamis, 31 Desember" aria-pressed="false">31</button><span class="adjacent">1</span><span class="adjacent">2</span><span class="adjacent">3</span>
+            </div>
+            <div class="legend"><span><i class="scheduled-dot" aria-hidden="true"></i>Jadwal perawatan</span></div>
+          </section>
+          <aside class="panel day-panel" aria-labelledby="day-title">
+            <div class="day-panel-heading">
+              <div><h2 id="day-title">Kamis, 3 Desember</h2></div>
+              <span id="day-count">2 jadwal</span>
+            </div>
+            <div class="schedule-list" id="admin-schedule-list">
+              <article class="schedule-row"><div><h3>Siram Bayam</h3><p>07.00 – 07.30 · Selesai</p></div><div class="row-actions"><button type="button" disabled>Edit</button><button type="button" disabled>Hapus</button></div></article>
+              <article class="schedule-row"><div><h3>Pupuk Minggu ke-4</h3><p>17.00 – 17.30 · Terjadwal</p></div><div class="row-actions"><button type="button" disabled>Edit</button><button type="button" disabled>Hapus</button></div></article>
+            </div>
+            <p class="empty-state" id="admin-empty" hidden>Tidak ada jadwal untuk tanggal ini.</p>
+            <button class="add-schedule" type="button" disabled>+ Tambah Jadwal</button>
+            <p class="status-note">Perubahan jadwal belum tersimpan.</p>
+          </aside>
+        </div>
+      </main>
+      <nav class="mobile-nav" aria-label="Navigasi admin">
+        <a href="dashboardadmin.html" aria-label="Beranda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/></svg><span>Beranda</span></a>
+        <a class="is-current" href="kalendertanamadmin.html" aria-current="page" aria-label="Kalender Tanam"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg><span>Kalender</span></a>
+        <a href="messagesadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-5.5A7.5 7.5 0 1 1 20 11.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Pesan</span></a>
+        <a href="bagihasiladmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Bagi Hasil</span></a>
+        <a href="profileadmin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg><span>Profile</span></a>
+      </nav>
+    </div>
+    <script>
+      function selectAdminCalendarDay(event) {
+        const day = event.target.closest("[data-day]");
+        if (!day) return;
+        document.querySelectorAll("[data-day]").forEach(function (item) {
+          item.classList.remove("is-selected");
+          item.setAttribute("aria-pressed", "false");
+        });
+        day.classList.add("is-selected");
+        day.setAttribute("aria-pressed", "true");
+        document.getElementById("day-title").textContent = day.dataset.day;
+        const hasSchedule = day.dataset.hasSchedule === "true";
+        document.getElementById("admin-schedule-list").hidden = !hasSchedule;
+        document.getElementById("admin-empty").hidden = hasSchedule;
+        document.getElementById("day-count").textContent = hasSchedule ? "2 jadwal" : "0 jadwal";
+      }
+
+      document.querySelector(".days").addEventListener("click", selectAdminCalendarDay);
+    </script>
+  </body>
+</html>
